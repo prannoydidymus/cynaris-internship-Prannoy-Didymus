@@ -1,0 +1,9 @@
+A,B,C,D,E,F,G,H,I
+1,,apple,,," spaced ",Male,1,10
+2,2,banana,,1,"trim ",Female,1,10
+,,banana,,2,trim,Female,2,20
+4,4,orange,keep,3," spaced ",Male,2,20
+,5,banana,drop,,"",,3,30
+6,6,,,5,clean,Other,3,30
+7,7,apple,drop,6,clean,Male,3,30
+21,,apple,,,,,1,10
