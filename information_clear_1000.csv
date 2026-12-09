@@ -1,0 +1,1001 @@
+A,B,C,D,E,F,G,H,I
+90.0,99.0,banana,keep,4.0, spaced,Male,5,50
+774.0,,banana,drop,,clean,Female,3,40
+655.0,314.0,orange,drop,22.0,trim,Other,4,20
+439.0,342.0,grape,review,72.0, spaced ,Male,5,50
+434.0,387.0,banana,drop,57.0, spaced ,Male,1,50
+859.0,476.0,grape,keep,21.0,trim ,Male,1,10
+86.0,249.0,grape,drop,47.0,trim,Female,5,10
+698.0,415.0,apple,drop,4.0, spaced,Other,3,20
+202.0,359.0,mango,review,, spaced ,Female,4,40
+95.0,139.0,apple,drop,31.0,trim,Female,2,30
+527.0,423.0,grape,drop,39.0,trim ,Other,5,30
+976.0,27.0,orange,review,16.0, spaced ,Male,4,30
+736.0,300.0,grape,drop,37.0,clean,,2,30
+762.0,471.0,grape,,40.0,clean,Male,4,40
+718.0,330.0,grape,review,23.0, spaced,Male,1,10
+787.0,469.0,grape,review,98.0,trim,Other,2,30
+514.0,29.0,mango,review,28.0,trim ,Female,2,20
+129.0,267.0,grape,drop,19.0, spaced,Female,4,40
+840.0,391.0,mango,keep,55.0,trim ,Male,4,10
+451.0,322.0,orange,,,clean,Female,1,10
+501.0,441.0,banana,keep,46.0, spaced,Other,5,30
+371.0,232.0,banana,drop,73.0, spaced ,Male,5,30
+183.0,,grape,,8.0, spaced,Male,3,30
+927.0,210.0,orange,drop,51.0,trim ,Male,2,50
+782.0,437.0,,keep,3.0,trim,Female,3,40
+644.0,60.0,banana,keep,5.0,trim ,Other,3,20
+403.0,128.0,mango,review,10.0, spaced ,Male,4,40
+823.0,49.0,grape,,17.0,clean,Other,2,30
+,,grape,drop,35.0,trim,Other,1,20
+444.0,117.0,apple,review,94.0,trim,Female,4,10
+451.0,159.0,apple,,91.0,trim,Other,4,10
+228.0,,banana,drop,11.0,clean,Other,2,20
+93.0,181.0,mango,,100.0, spaced,Other,4,50
+,,orange,review,64.0,trim,Female,3,30
+888.0,11.0,grape,drop,56.0, spaced ,Male,3,30
+64.0,114.0,orange,review,80.0,trim ,Other,1,20
+859.0,458.0,orange,review,49.0,trim,Female,2,20
+828.0,275.0,grape,drop,27.0, spaced ,Male,2,40
+277.0,498.0,mango,,53.0,trim ,Other,5,10
+632.0,,orange,keep,73.0,trim ,Female,5,40
+166.0,176.0,orange,review,69.0,,Other,5,50
+759.0,82.0,mango,keep,17.0,trim,Other,3,50
+701.0,200.0,banana,drop,94.0, spaced,Male,2,20
+355.0,282.0,mango,drop,29.0,trim,Other,3,50
+68.0,,orange,keep,82.0,trim,Other,4,20
+971.0,185.0,mango,drop,32.0, spaced,Other,4,20
+446.0,386.0,orange,review,7.0,clean,Male,4,20
+,314.0,grape,keep,100.0,trim ,Other,3,10
+678.0,146.0,banana,keep,59.0,trim ,Other,4,20
+779.0,457.0,grape,keep,22.0,clean,Other,5,50
+760.0,,banana,keep,1.0, spaced ,Female,4,40
+195.0,76.0,grape,keep,13.0, spaced ,Other,3,20
+364.0,482.0,grape,drop,17.0, spaced ,Female,5,20
+467.0,457.0,orange,review,93.0,clean,Male,5,20
+,25.0,orange,review,18.0,trim,Other,4,10
+44.0,452.0,banana,review,17.0,,Female,5,10
+547.0,474.0,grape,review,84.0,clean,Male,2,50
+155.0,415.0,orange,drop,88.0,clean,Female,3,40
+744.0,128.0,orange,review,21.0,clean,Male,2,40
+684.0,316.0,apple,,66.0, spaced ,Female,2,20
+923.0,270.0,apple,,54.0, spaced,Female,4,50
+745.0,311.0,apple,keep,58.0, spaced ,,4,10
+367.0,309.0,mango,review,32.0,trim,Other,1,50
+968.0,320.0,mango,keep,76.0,trim,Female,4,30
+411.0,258.0,apple,keep,89.0,trim ,Other,1,20
+,346.0,apple,drop,73.0,trim ,Male,1,40
+906.0,264.0,grape,review,91.0, spaced ,Other,3,30
+371.0,,orange,keep,12.0,trim,Male,2,20
+77.0,18.0,banana,keep,66.0,clean,Other,5,40
+470.0,480.0,grape,drop,100.0,trim ,Other,1,40
+796.0,455.0,banana,review,54.0,trim,Male,1,40
+190.0,293.0,apple,review,95.0, spaced,Male,4,30
+463.0,88.0,banana,drop,35.0,trim ,Other,2,20
+130.0,391.0,mango,drop,90.0,trim ,Other,4,30
+687.0,72.0,grape,drop,94.0, spaced ,Other,4,50
+476.0,189.0,apple,review,63.0,trim,Male,1,20
+331.0,165.0,orange,keep,71.0,trim ,Female,3,50
+227.0,7.0,,keep,53.0, spaced,Female,3,10
+,404.0,mango,keep,32.0,,Other,1,10
+670.0,255.0,grape,,54.0,,Other,4,20
+,159.0,apple,,97.0, spaced ,Other,5,10
+438.0,254.0,banana,review,2.0,trim ,Female,5,50
+161.0,1.0,banana,drop,, spaced ,Male,1,20
+833.0,219.0,apple,,50.0,trim,Other,1,10
+,260.0,apple,keep,34.0, spaced ,Male,5,40
+701.0,170.0,banana,drop,63.0, spaced ,Male,2,50
+98.0,416.0,orange,keep,37.0,trim,Male,4,50
+313.0,125.0,banana,review,66.0,trim,Female,2,10
+768.0,69.0,,drop,11.0,trim ,Male,2,40
+833.0,264.0,,,34.0,trim,Female,4,20
+436.0,444.0,apple,review,,trim,Male,2,50
+805.0,188.0,mango,keep,48.0,clean,Other,1,40
+,24.0,orange,drop,72.0,trim,Female,3,40
+388.0,485.0,banana,drop,64.0, spaced,,1,50
+899.0,223.0,mango,,33.0,trim ,Other,1,50
+289.0,87.0,mango,keep,, spaced ,Female,4,10
+,308.0,mango,keep,97.0,trim,Male,3,40
+683.0,160.0,apple,keep,, spaced ,Female,3,10
+637.0,469.0,grape,review,4.0,clean,Other,1,50
+140.0,147.0,mango,keep,71.0,trim ,,1,40
+90.0,99.0,banana,keep,4.0, spaced,Male,5,50
+774.0,,banana,drop,,clean,Female,3,40
+655.0,314.0,orange,drop,22.0,trim,Other,4,20
+439.0,342.0,grape,review,72.0, spaced ,Male,5,50
+434.0,387.0,banana,drop,57.0, spaced ,Male,1,50
+859.0,476.0,grape,keep,21.0,trim ,Male,1,10
+86.0,249.0,grape,drop,47.0,trim,Female,5,10
+698.0,415.0,apple,drop,4.0, spaced,Other,3,20
+202.0,359.0,mango,review,, spaced ,Female,4,40
+95.0,139.0,apple,drop,31.0,trim,Female,2,30
+278.0,275.0,orange,,45.0, spaced,Other,4,20
+781.0,347.0,banana,,18.0,trim,,1,10
+556.0,497.0,apple,keep,, spaced,Male,4,40
+459.0,13.0,orange,keep,2.0, spaced ,Other,5,50
+506.0,120.0,grape,drop,,trim ,Female,2,30
+569.0,,orange,keep,39.0,trim ,Other,5,50
+38.0,128.0,mango,drop,77.0,clean,Other,4,10
+140.0,,grape,review,74.0,clean,Other,1,40
+,,orange,keep,48.0,trim,Other,2,40
+115.0,16.0,apple,review,98.0,trim ,Male,4,50
+440.0,408.0,orange,review,80.0,trim,Male,4,30
+,309.0,apple,review,89.0,trim ,Male,1,50
+655.0,308.0,grape,keep,10.0,trim,Female,4,10
+,340.0,apple,keep,49.0,trim ,Other,5,10
+856.0,58.0,mango,,96.0, spaced,Other,1,40
+,374.0,banana,keep,82.0,clean,Female,5,10
+80.0,125.0,orange,keep,46.0,,Other,3,50
+765.0,259.0,apple,drop,, spaced,Male,4,10
+575.0,339.0,banana,keep,29.0,clean,Female,1,40
+635.0,302.0,mango,,58.0,trim ,Female,4,30
+566.0,162.0,banana,review,65.0,trim,Male,3,40
+554.0,199.0,orange,review,93.0, spaced ,Female,2,40
+91.0,239.0,mango,review,10.0, spaced ,Other,4,30
+560.0,21.0,grape,keep,40.0,trim,Other,2,30
+795.0,364.0,,drop,28.0,clean,Other,1,30
+304.0,50.0,banana,drop,97.0,trim ,Other,3,40
+603.0,230.0,banana,keep,17.0,trim ,Female,4,40
+31.0,328.0,banana,,23.0, spaced,Male,1,30
+348.0,41.0,banana,drop,30.0, spaced,Other,5,20
+437.0,498.0,orange,review,11.0,trim,Female,4,10
+983.0,189.0,,keep,65.0,,Female,5,40
+215.0,8.0,banana,drop,53.0,clean,Male,3,20
+277.0,330.0,orange,keep,56.0,clean,Other,1,30
+409.0,279.0,banana,,91.0, spaced,Other,1,50
+993.0,321.0,banana,drop,44.0, spaced,Other,3,40
+854.0,376.0,orange,keep,32.0,clean,Male,3,20
+35.0,238.0,mango,keep,38.0, spaced ,Other,4,30
+234.0,414.0,orange,drop,81.0,trim ,Female,4,20
+822.0,186.0,orange,keep,53.0,clean,Male,4,40
+59.0,273.0,mango,keep,17.0,clean,Female,3,10
+856.0,80.0,grape,review,69.0,trim,Female,1,50
+282.0,310.0,banana,review,75.0,trim,,3,50
+918.0,131.0,banana,drop,25.0,clean,Male,5,20
+294.0,349.0,orange,review,56.0,trim,Female,5,20
+435.0,401.0,orange,,57.0, spaced ,Other,5,30
+662.0,430.0,,keep,18.0, spaced,Other,1,40
+,465.0,apple,review,1.0,trim ,Other,3,40
+558.0,62.0,banana,,,trim ,Female,4,10
+506.0,69.0,mango,review,62.0, spaced ,Other,2,40
+784.0,464.0,grape,drop,72.0,trim,Male,3,10
+997.0,191.0,mango,,38.0, spaced,Other,1,20
+665.0,14.0,apple,keep,52.0, spaced ,Female,1,40
+410.0,144.0,orange,review,99.0,trim ,Female,1,50
+407.0,419.0,orange,review,23.0, spaced ,Female,5,40
+,178.0,orange,drop,66.0, spaced ,Other,5,10
+815.0,39.0,orange,,14.0,clean,Male,3,40
+322.0,362.0,banana,,7.0,trim ,Female,1,10
+167.0,98.0,apple,review,96.0,clean,Other,2,20
+335.0,177.0,,drop,13.0,trim,Female,3,10
+23.0,2.0,mango,drop,66.0,clean,Male,1,50
+107.0,301.0,apple,,52.0, spaced ,Female,4,20
+91.0,223.0,orange,drop,81.0,trim ,Other,5,30
+772.0,434.0,orange,keep,55.0,trim,Other,5,40
+723.0,168.0,grape,keep,70.0, spaced ,Male,5,50
+697.0,103.0,mango,drop,90.0,trim,Female,5,50
+462.0,83.0,orange,review,83.0,trim,Other,1,10
+718.0,101.0,grape,review,73.0,trim,Male,3,20
+162.0,226.0,mango,drop,,trim,Male,3,30
+901.0,44.0,mango,keep,17.0,clean,Male,1,40
+502.0,202.0,banana,,50.0,clean,Female,1,20
+939.0,,mango,keep,66.0, spaced ,Female,3,20
+153.0,384.0,orange,drop,67.0,clean,Male,4,40
+498.0,319.0,apple,drop,79.0, spaced,Male,2,30
+697.0,447.0,grape,review,11.0, spaced,Female,3,40
+496.0,391.0,mango,review,18.0,trim ,Other,1,20
+447.0,327.0,banana,,,clean,Male,1,30
+167.0,432.0,orange,keep,55.0, spaced,Female,3,10
+382.0,63.0,banana,review,64.0,,,3,10
+239.0,410.0,apple,keep,12.0, spaced,Female,4,10
+302.0,148.0,mango,drop,87.0,,Female,5,10
+684.0,367.0,,,31.0,clean,Male,1,20
+631.0,457.0,orange,review,67.0,clean,Other,2,10
+608.0,249.0,apple,drop,76.0,clean,Other,5,10
+,45.0,grape,keep,4.0, spaced,Other,1,50
+960.0,186.0,mango,drop,87.0, spaced,Other,5,50
+88.0,204.0,grape,review,98.0,trim,Female,5,20
+343.0,469.0,grape,drop,96.0,,Female,1,50
+,472.0,mango,drop,14.0,clean,Other,1,10
+339.0,285.0,mango,drop,40.0, spaced,Male,4,10
+962.0,476.0,mango,,24.0,trim ,Male,3,20
+367.0,219.0,banana,keep,46.0,,Male,5,20
+909.0,206.0,orange,review,98.0,,Female,3,10
+496.0,419.0,mango,keep,77.0, spaced,Male,4,50
+700.0,334.0,banana,review,78.0, spaced,Female,2,50
+458.0,262.0,grape,keep,43.0, spaced ,Female,2,20
+266.0,229.0,apple,,94.0,,Other,1,20
+765.0,353.0,mango,drop,93.0,clean,Female,1,40
+970.0,377.0,grape,drop,81.0, spaced ,,1,50
+,246.0,grape,drop,82.0, spaced ,Other,5,20
+779.0,16.0,mango,review,66.0,trim ,Female,1,40
+262.0,51.0,banana,keep,10.0, spaced,Male,3,10
+717.0,73.0,orange,,29.0,clean,Female,3,30
+,232.0,mango,,77.0,trim,Male,1,50
+450.0,308.0,apple,review,33.0,clean,Female,5,30
+737.0,402.0,mango,keep,18.0,trim,Other,3,40
+273.0,117.0,banana,,95.0, spaced,Male,1,40
+80.0,394.0,orange,drop,49.0, spaced ,Other,1,40
+97.0,334.0,orange,keep,,trim ,Female,4,40
+448.0,,grape,review,29.0,trim ,Other,4,50
+903.0,176.0,mango,review,36.0, spaced,Other,3,10
+128.0,152.0,banana,,35.0,trim,Other,3,50
+456.0,444.0,apple,review,38.0,clean,Male,1,50
+705.0,,orange,keep,44.0, spaced,,1,50
+203.0,410.0,grape,review,30.0, spaced ,Female,3,20
+722.0,265.0,grape,keep,82.0, spaced,Other,2,30
+306.0,247.0,grape,review,33.0, spaced ,Other,2,20
+809.0,156.0,banana,,45.0,clean,Female,2,50
+580.0,387.0,mango,drop,87.0,clean,Other,4,30
+547.0,44.0,apple,keep,44.0, spaced,Female,2,20
+177.0,,apple,drop,2.0, spaced ,Male,2,40
+464.0,68.0,apple,review,1.0, spaced,Other,2,10
+857.0,248.0,mango,review,44.0,clean,Female,4,20
+20.0,150.0,apple,drop,65.0, spaced ,Male,1,20
+759.0,99.0,,keep,95.0,trim,Male,5,20
+493.0,189.0,mango,drop,14.0, spaced,Other,3,30
+720.0,431.0,grape,review,55.0,trim,Other,2,10
+664.0,280.0,mango,keep,,trim ,Other,4,50
+,412.0,apple,review,46.0,,Female,5,30
+,457.0,orange,review,45.0,trim,Male,1,20
+628.0,452.0,orange,review,32.0, spaced,Female,2,10
+141.0,176.0,grape,drop,2.0,clean,Male,1,50
+585.0,439.0,grape,keep,,clean,Male,1,50
+95.0,,orange,keep,53.0,clean,,4,30
+650.0,480.0,banana,review,23.0,clean,Female,1,20
+629.0,176.0,apple,drop,33.0,trim,Male,2,30
+85.0,115.0,orange,keep,10.0,clean,Male,5,50
+758.0,293.0,banana,review,,trim ,Male,4,20
+416.0,466.0,orange,keep,13.0,trim,Other,4,40
+787.0,451.0,grape,review,38.0,trim ,,1,50
+42.0,286.0,orange,drop,17.0, spaced,Female,5,40
+180.0,75.0,orange,drop,24.0,clean,Female,1,50
+494.0,212.0,apple,keep,31.0,trim,Female,4,50
+189.0,358.0,grape,keep,30.0,,Female,4,10
+330.0,281.0,orange,review,2.0,trim,Other,3,20
+661.0,173.0,apple,drop,12.0,,Other,5,10
+145.0,172.0,banana,review,96.0,trim ,Male,5,30
+678.0,30.0,grape,,67.0, spaced,Other,1,30
+104.0,145.0,mango,keep,13.0,trim ,Male,5,10
+176.0,335.0,orange,drop,29.0, spaced ,Male,2,30
+588.0,121.0,mango,review,39.0,clean,Female,4,10
+794.0,497.0,apple,drop,91.0,clean,Female,5,30
+171.0,42.0,banana,,88.0,trim ,Other,3,20
+300.0,295.0,mango,,78.0,clean,Other,5,50
+926.0,249.0,apple,review,11.0,clean,Male,5,40
+990.0,417.0,grape,review,50.0,clean,Female,3,40
+582.0,444.0,banana,review,49.0, spaced,Other,1,50
+448.0,272.0,banana,drop,64.0,,Other,3,10
+347.0,316.0,orange,drop,85.0,trim,Female,5,20
+613.0,,banana,,33.0,trim ,Female,2,40
+591.0,261.0,mango,keep,56.0, spaced ,Female,5,40
+295.0,93.0,mango,review,,trim,Male,1,10
+23.0,,orange,keep,22.0,,Female,4,20
+152.0,121.0,orange,review,32.0,clean,Other,4,20
+,233.0,apple,drop,74.0, spaced ,Male,1,10
+419.0,308.0,banana,review,44.0,clean,Other,3,40
+483.0,105.0,apple,review,69.0,clean,Male,1,10
+468.0,125.0,mango,drop,,clean,Male,2,50
+783.0,412.0,banana,drop,37.0,trim,,5,30
+65.0,189.0,banana,drop,96.0, spaced ,Female,1,40
+83.0,100.0,mango,drop,5.0,trim,Female,5,30
+276.0,357.0,grape,keep,90.0,clean,Female,4,50
+,359.0,,keep,1.0,trim,Female,4,20
+672.0,,apple,review,39.0,trim,Female,2,30
+,380.0,orange,,83.0,,Other,5,10
+442.0,496.0,orange,keep,69.0,,Female,2,50
+938.0,288.0,banana,keep,33.0,trim ,Male,3,30
+162.0,144.0,grape,drop,89.0,clean,Male,1,10
+572.0,432.0,mango,review,14.0,trim ,Female,5,50
+543.0,133.0,banana,review,68.0,trim,Female,4,50
+474.0,146.0,banana,,52.0,trim,Female,1,10
+808.0,415.0,banana,keep,21.0,clean,Male,4,50
+267.0,441.0,,,93.0, spaced,Male,1,40
+954.0,170.0,apple,drop,77.0,clean,Male,3,20
+332.0,365.0,mango,keep,1.0, spaced ,Other,3,40
+546.0,462.0,grape,drop,9.0,clean,Female,5,40
+,400.0,,drop,6.0,trim ,Other,2,30
+850.0,3.0,orange,review,42.0, spaced ,Female,1,40
+439.0,333.0,mango,keep,42.0, spaced ,Male,3,10
+285.0,85.0,grape,review,73.0, spaced,,5,50
+22.0,424.0,banana,review,68.0,trim,Other,4,50
+364.0,34.0,apple,review,2.0,trim ,Female,1,20
+827.0,497.0,grape,,48.0, spaced ,Male,1,30
+10.0,89.0,apple,review,79.0,clean,Male,4,20
+897.0,211.0,apple,keep,,clean,Other,4,20
+543.0,118.0,mango,drop,30.0,trim ,Male,3,20
+141.0,407.0,orange,drop,5.0, spaced ,Other,1,50
+303.0,197.0,grape,review,,trim ,Other,2,40
+555.0,373.0,banana,,35.0,clean,Male,5,50
+316.0,34.0,apple,drop,45.0, spaced ,Female,1,40
+109.0,227.0,apple,,36.0,trim ,Female,2,40
+666.0,456.0,banana,keep,10.0, spaced ,Other,3,10
+673.0,464.0,apple,review,35.0,trim,Other,4,50
+119.0,105.0,orange,keep,29.0, spaced ,Male,5,40
+282.0,198.0,banana,review,49.0, spaced ,Male,3,10
+244.0,205.0,orange,review,8.0, spaced ,Other,3,10
+660.0,,orange,review,80.0,clean,Female,2,40
+731.0,269.0,banana,keep,42.0,,Male,1,20
+727.0,,orange,keep,32.0,,Female,2,20
+939.0,382.0,apple,drop,91.0,trim ,Male,2,20
+769.0,113.0,banana,drop,75.0,trim ,Male,1,50
+321.0,158.0,mango,review,14.0,,Other,4,20
+108.0,421.0,mango,drop,15.0, spaced,Male,2,20
+615.0,345.0,orange,keep,1.0,trim,Other,3,20
+917.0,199.0,mango,review,57.0,trim ,Male,2,10
+976.0,457.0,orange,review,36.0,clean,Male,3,10
+231.0,,apple,drop,38.0,trim,Other,1,30
+237.0,283.0,mango,review,51.0, spaced ,Male,4,10
+,123.0,orange,review,54.0,clean,Female,4,40
+142.0,,grape,drop,1.0, spaced ,Female,2,30
+,246.0,grape,,11.0, spaced ,Female,2,30
+547.0,282.0,banana,drop,79.0,clean,Female,4,20
+371.0,403.0,grape,drop,96.0,,Male,2,40
+,196.0,orange,review,84.0,trim ,Male,1,30
+830.0,448.0,banana,,91.0, spaced ,Male,2,10
+461.0,304.0,banana,,47.0,trim,Male,5,30
+809.0,36.0,grape,drop,83.0,clean,Female,3,10
+964.0,370.0,banana,drop,,trim ,Female,2,30
+318.0,288.0,apple,drop,90.0,trim,Male,3,30
+,195.0,mango,drop,15.0,trim ,Male,2,30
+953.0,234.0,banana,drop,15.0, spaced,Other,4,20
+635.0,151.0,grape,drop,41.0,clean,Male,3,30
+291.0,308.0,grape,,51.0,trim ,Female,3,40
+622.0,284.0,mango,keep,96.0,trim,,3,50
+516.0,224.0,grape,,32.0, spaced,Other,3,50
+906.0,143.0,grape,review,84.0,trim ,Other,3,10
+256.0,200.0,mango,review,89.0, spaced ,Female,2,40
+992.0,249.0,mango,drop,97.0,trim ,Female,5,10
+937.0,236.0,apple,drop,19.0,clean,Other,2,30
+181.0,155.0,grape,drop,25.0, spaced,Other,5,40
+165.0,291.0,apple,drop,,trim ,Male,4,30
+534.0,114.0,mango,keep,74.0, spaced ,Other,3,50
+45.0,251.0,apple,drop,69.0, spaced ,Other,2,50
+299.0,61.0,banana,keep,,trim,Other,3,50
+436.0,,apple,keep,9.0, spaced ,Male,5,40
+970.0,392.0,grape,drop,53.0, spaced ,Female,1,40
+993.0,409.0,apple,review,74.0,clean,Male,3,50
+152.0,348.0,apple,keep,48.0, spaced,,4,20
+892.0,373.0,orange,,,trim ,Female,4,20
+91.0,,,drop,60.0,,Male,1,20
+749.0,171.0,orange,review,67.0,trim,Male,3,40
+846.0,328.0,orange,drop,,clean,Male,1,20
+891.0,401.0,grape,review,, spaced,Female,5,10
+224.0,292.0,orange,drop,32.0, spaced,,2,40
+,427.0,banana,,61.0,trim ,Other,3,40
+116.0,137.0,orange,drop,86.0, spaced,Other,5,30
+519.0,77.0,apple,drop,22.0, spaced ,,3,50
+470.0,44.0,banana,drop,29.0, spaced,Other,1,40
+316.0,292.0,,review,5.0, spaced ,Female,5,50
+23.0,333.0,banana,review,38.0, spaced ,Female,4,20
+773.0,143.0,apple,,5.0, spaced ,Other,4,10
+336.0,,apple,review,75.0, spaced ,Female,1,20
+662.0,370.0,mango,review,9.0,trim,Female,3,50
+411.0,181.0,banana,review,70.0,clean,Female,3,50
+374.0,120.0,apple,drop,58.0,clean,Male,2,10
+887.0,372.0,grape,drop,99.0, spaced ,Other,3,50
+95.0,336.0,orange,review,35.0,trim ,Other,2,30
+737.0,86.0,orange,drop,35.0, spaced ,Other,3,50
+747.0,128.0,mango,drop,,,Male,5,40
+380.0,243.0,banana,drop,54.0,clean,,4,10
+263.0,256.0,orange,drop,22.0,clean,,2,30
+6.0,83.0,grape,keep,12.0,trim ,Male,2,10
+937.0,475.0,grape,keep,95.0,trim ,Male,1,20
+948.0,,banana,keep,68.0, spaced,Male,2,40
+241.0,191.0,grape,drop,12.0,trim,Male,1,40
+,31.0,grape,drop,62.0,trim ,,1,40
+123.0,438.0,apple,drop,31.0, spaced,Male,5,40
+68.0,118.0,apple,review,19.0, spaced ,Other,5,10
+,,grape,,48.0,trim ,Male,3,30
+892.0,249.0,apple,drop,79.0,clean,Female,4,30
+154.0,438.0,mango,keep,1.0,trim,Female,3,30
+747.0,90.0,,,36.0, spaced ,Other,4,20
+180.0,83.0,mango,drop,93.0, spaced,Other,5,40
+368.0,401.0,grape,,40.0,trim ,Other,1,40
+600.0,410.0,orange,keep,10.0,clean,Other,2,30
+720.0,272.0,banana,review,43.0,trim ,Male,1,10
+875.0,17.0,banana,,69.0,,Male,4,10
+45.0,472.0,grape,keep,100.0, spaced,Female,5,20
+197.0,197.0,grape,keep,63.0,clean,Male,4,30
+281.0,468.0,banana,keep,6.0, spaced,Female,4,50
+311.0,436.0,orange,drop,81.0,trim,Female,3,40
+999.0,426.0,mango,review,79.0, spaced ,Male,1,30
+778.0,345.0,banana,keep,66.0,trim,Male,4,20
+321.0,337.0,grape,keep,90.0,trim,Other,5,10
+972.0,267.0,apple,drop,77.0,clean,Female,5,10
+500.0,13.0,mango,review,24.0,trim ,Other,2,10
+501.0,,apple,drop,43.0,clean,Female,2,50
+434.0,366.0,banana,review,51.0,trim,Female,4,10
+144.0,407.0,orange,drop,49.0,clean,Other,1,50
+935.0,280.0,banana,,64.0,trim,Male,1,30
+14.0,355.0,apple,,71.0,trim ,Male,5,40
+175.0,11.0,grape,review,11.0,trim ,Other,5,50
+230.0,235.0,apple,drop,57.0, spaced,,3,40
+280.0,254.0,mango,,, spaced ,Male,3,10
+132.0,447.0,apple,keep,52.0,trim ,Female,3,50
+18.0,156.0,banana,drop,43.0,trim,Female,1,10
+,115.0,mango,drop,21.0, spaced ,Other,2,30
+970.0,177.0,apple,drop,100.0, spaced,,2,40
+122.0,,apple,,26.0,trim ,Male,5,20
+297.0,280.0,grape,drop,6.0,trim ,Other,3,40
+507.0,,apple,drop,36.0,trim ,,4,40
+928.0,401.0,mango,keep,76.0, spaced ,Female,1,50
+695.0,486.0,orange,drop,1.0,clean,Other,5,50
+767.0,37.0,mango,drop,50.0,trim,Male,5,20
+582.0,124.0,banana,review,42.0,trim ,Male,3,40
+418.0,151.0,apple,review,87.0, spaced,Other,2,50
+200.0,,mango,drop,1.0,clean,Female,5,10
+865.0,414.0,grape,keep,2.0,trim,Male,5,40
+805.0,70.0,mango,keep,57.0,trim,Other,3,50
+26.0,15.0,banana,keep,18.0,clean,Male,2,10
+716.0,431.0,orange,keep,71.0, spaced ,Male,4,40
+,481.0,orange,review,28.0, spaced,Female,2,10
+739.0,114.0,orange,keep,57.0,trim ,Female,4,30
+826.0,167.0,banana,,4.0, spaced ,Other,5,50
+132.0,252.0,banana,,70.0,trim,Female,3,50
+434.0,263.0,grape,keep,52.0, spaced,Male,1,40
+124.0,496.0,apple,review,1.0,clean,Other,3,40
+568.0,203.0,banana,review,27.0,trim ,Female,5,20
+,7.0,banana,,6.0,trim ,Male,2,50
+81.0,212.0,apple,drop,5.0,trim,Female,5,40
+,279.0,apple,drop,70.0,trim ,Female,2,50
+,259.0,orange,drop,43.0, spaced,Female,4,40
+,257.0,apple,keep,,trim ,Male,4,10
+133.0,462.0,banana,,26.0,trim ,Female,1,30
+489.0,404.0,orange,review,72.0, spaced ,Female,1,40
+509.0,,mango,keep,,clean,Other,5,40
+663.0,178.0,apple,keep,, spaced ,Other,4,20
+314.0,334.0,orange,,83.0, spaced,,4,10
+956.0,206.0,apple,drop,71.0, spaced,Female,2,50
+522.0,215.0,orange,review,75.0, spaced ,Female,1,50
+287.0,84.0,orange,review,74.0, spaced ,Female,2,50
+961.0,128.0,grape,review,45.0, spaced,Male,3,40
+925.0,371.0,orange,drop,73.0, spaced ,Male,4,50
+500.0,422.0,mango,review,85.0,trim,Other,2,30
+25.0,393.0,apple,keep,74.0, spaced,Male,2,40
+597.0,154.0,apple,drop,61.0, spaced ,Other,2,30
+556.0,69.0,apple,keep,8.0,clean,Other,5,40
+149.0,,banana,review,44.0,trim ,Other,4,10
+634.0,197.0,apple,drop,7.0,trim,Male,5,20
+841.0,259.0,apple,drop,11.0, spaced,Female,1,20
+106.0,447.0,banana,keep,37.0,clean,Other,3,30
+724.0,450.0,mango,review,47.0,trim ,Female,3,50
+,2.0,mango,drop,53.0, spaced,Female,3,10
+749.0,354.0,apple,review,91.0,trim,,2,40
+420.0,150.0,mango,drop,77.0, spaced ,,1,50
+7.0,,banana,keep,43.0,trim ,Male,1,40
+967.0,,orange,,34.0,trim ,Male,4,40
+166.0,17.0,banana,drop,72.0,clean,Female,3,10
+597.0,168.0,orange,,28.0, spaced,,1,40
+,277.0,grape,keep,89.0, spaced ,Other,2,20
+934.0,137.0,grape,,79.0,clean,,5,20
+,297.0,orange,drop,, spaced,Male,3,50
+805.0,231.0,grape,drop,25.0, spaced,Other,5,40
+433.0,400.0,,drop,63.0,clean,Female,1,50
+468.0,,apple,,83.0,trim ,Other,1,30
+635.0,29.0,banana,keep,8.0, spaced ,,3,20
+785.0,265.0,apple,drop,18.0, spaced,Female,4,50
+847.0,129.0,grape,keep,,trim,Female,5,40
+18.0,354.0,orange,keep,36.0,trim ,Other,3,50
+664.0,47.0,,keep,71.0,clean,Male,2,10
+,288.0,orange,,41.0,clean,Male,3,30
+288.0,495.0,banana,drop,100.0, spaced,Female,2,50
+830.0,47.0,apple,drop,30.0, spaced,Female,1,50
+251.0,151.0,mango,review,37.0, spaced,Other,1,40
+797.0,423.0,banana,drop,1.0, spaced ,Other,4,10
+464.0,267.0,,drop,25.0, spaced ,Male,4,30
+233.0,88.0,banana,review,24.0,trim ,Male,1,10
+,107.0,mango,drop,77.0,clean,Female,3,50
+531.0,383.0,banana,review,34.0,trim,Other,5,40
+766.0,431.0,mango,keep,21.0, spaced,Female,5,10
+607.0,181.0,orange,review,32.0, spaced,,3,40
+934.0,237.0,mango,review,57.0, spaced,Male,1,40
+868.0,392.0,grape,drop,79.0, spaced ,Other,4,10
+754.0,,apple,keep,98.0,,Male,3,10
+,104.0,orange,drop,5.0, spaced,Other,5,20
+290.0,388.0,orange,review,85.0, spaced,Other,3,10
+413.0,94.0,banana,drop,39.0,trim ,Male,4,30
+,,orange,,81.0,clean,Male,3,50
+375.0,249.0,,keep,4.0,,Female,3,10
+927.0,496.0,grape,drop,63.0, spaced ,Other,2,40
+426.0,17.0,mango,review,94.0,trim ,Male,3,30
+114.0,473.0,apple,drop,,trim ,Male,2,50
+,113.0,orange,review,80.0, spaced,Other,3,30
+963.0,18.0,grape,review,12.0, spaced ,Other,5,40
+868.0,363.0,apple,keep,99.0, spaced ,Male,2,50
+275.0,267.0,banana,keep,75.0,trim,Other,3,10
+454.0,419.0,,review,92.0,trim,Other,5,20
+532.0,55.0,apple,drop,,,Other,1,20
+248.0,41.0,mango,review,32.0, spaced ,Male,2,10
+269.0,284.0,orange,,42.0,trim,Other,3,40
+237.0,442.0,grape,drop,70.0, spaced,Male,3,10
+995.0,203.0,orange,keep,18.0, spaced ,Male,2,20
+,399.0,mango,review,31.0,clean,Male,4,10
+841.0,454.0,mango,drop,10.0, spaced ,Female,3,40
+817.0,435.0,grape,keep,89.0,trim ,Other,2,40
+960.0,255.0,banana,drop,25.0, spaced,Male,3,30
+106.0,350.0,orange,keep,42.0,trim ,Male,5,30
+882.0,263.0,mango,keep,46.0,trim,Male,5,30
+67.0,,orange,drop,38.0,trim ,Male,2,10
+476.0,,orange,drop,78.0,clean,,1,20
+595.0,263.0,apple,drop,92.0,trim,Male,1,50
+358.0,219.0,mango,review,58.0,trim,Male,3,10
+147.0,327.0,grape,drop,84.0,,Male,4,40
+193.0,,banana,review,12.0,trim,Male,1,10
+825.0,460.0,orange,,97.0,trim,Other,3,10
+319.0,307.0,orange,review,12.0, spaced,Male,2,20
+311.0,51.0,apple,keep,7.0,trim,Female,5,20
+924.0,294.0,mango,review,3.0, spaced,Female,4,20
+144.0,158.0,mango,keep,25.0,clean,Male,3,50
+916.0,14.0,mango,drop,, spaced,Female,3,50
+921.0,37.0,banana,drop,,trim,Male,1,40
+599.0,296.0,banana,keep,80.0,trim,Female,3,10
+166.0,473.0,apple,keep,43.0, spaced ,Male,2,50
+156.0,253.0,grape,review,11.0,,Female,1,50
+285.0,223.0,banana,review,48.0, spaced ,Female,2,10
+578.0,45.0,mango,keep,24.0,,Female,4,20
+154.0,338.0,mango,drop,30.0,trim ,Male,3,40
+456.0,28.0,apple,keep,52.0,trim ,Other,5,10
+116.0,421.0,mango,review,80.0,clean,Male,2,10
+,409.0,apple,review,59.0,trim ,Male,4,40
+22.0,496.0,orange,review,23.0, spaced ,Male,3,20
+710.0,143.0,orange,drop,72.0,trim,Other,5,30
+56.0,81.0,mango,,70.0,trim,Male,5,40
+195.0,150.0,grape,,24.0, spaced ,Female,4,30
+175.0,400.0,mango,keep,86.0,trim ,Other,3,40
+831.0,110.0,orange,review,85.0,trim ,Male,3,10
+54.0,444.0,mango,keep,61.0,clean,Male,4,10
+430.0,78.0,,review,30.0,trim ,Male,5,20
+592.0,,mango,review,36.0, spaced ,Other,2,20
+516.0,110.0,orange,,44.0,trim ,Other,5,20
+681.0,378.0,banana,review,19.0,trim,,5,40
+804.0,302.0,mango,review,31.0,clean,Other,1,10
+394.0,,grape,drop,14.0, spaced ,Other,2,10
+829.0,329.0,mango,drop,16.0, spaced,,2,20
+318.0,325.0,,keep,75.0,trim ,Male,3,20
+985.0,278.0,mango,drop,13.0,trim ,Male,2,10
+505.0,258.0,grape,review,47.0, spaced ,Other,2,10
+737.0,51.0,grape,drop,43.0,trim ,Other,1,30
+876.0,130.0,apple,keep,5.0,trim,Other,1,10
+793.0,264.0,,drop,84.0,,Female,3,10
+852.0,68.0,grape,review,99.0,clean,Other,2,50
+537.0,238.0,grape,keep,64.0,trim,Other,3,10
+44.0,59.0,mango,review,68.0, spaced ,Other,2,10
+494.0,,banana,keep,24.0,trim ,Other,2,10
+182.0,52.0,banana,keep,85.0,clean,Male,5,30
+890.0,47.0,mango,drop,,clean,Other,5,40
+237.0,319.0,mango,drop,44.0,trim,Other,2,40
+229.0,111.0,apple,review,71.0,trim,Male,1,40
+250.0,176.0,banana,keep,96.0,trim,Other,5,10
+,158.0,mango,keep,,,Female,4,20
+572.0,109.0,apple,drop,20.0,trim,Male,3,40
+949.0,381.0,,review,34.0,trim,Other,4,40
+417.0,346.0,apple,review,19.0,trim ,Male,2,20
+283.0,120.0,apple,drop,34.0,trim,Female,3,50
+50.0,344.0,grape,review,90.0,clean,Other,2,50
+8.0,357.0,grape,review,19.0, spaced,Male,4,40
+374.0,270.0,orange,review,90.0,,Male,1,40
+926.0,290.0,mango,review,,clean,Other,3,50
+524.0,,banana,drop,50.0,clean,Other,5,40
+894.0,227.0,orange,review,53.0, spaced ,Female,1,30
+102.0,193.0,grape,keep,13.0,trim ,Female,1,20
+94.0,270.0,grape,drop,19.0,trim ,Other,5,20
+834.0,418.0,banana,review,31.0,clean,Other,5,50
+107.0,355.0,grape,keep,,clean,Other,3,20
+52.0,38.0,orange,drop,76.0, spaced ,Male,1,40
+,230.0,orange,review,55.0, spaced ,Female,3,30
+925.0,370.0,mango,keep,,trim,Other,2,20
+690.0,112.0,banana,review,87.0, spaced,Male,3,30
+100.0,495.0,grape,drop,35.0, spaced ,Female,1,10
+838.0,405.0,mango,review,82.0, spaced,Male,5,40
+844.0,424.0,grape,drop,7.0, spaced ,Other,4,10
+801.0,41.0,mango,,43.0,trim ,Other,4,10
+903.0,290.0,,review,67.0,clean,Male,3,20
+,264.0,banana,keep,47.0,clean,Female,2,30
+980.0,314.0,mango,keep,74.0, spaced,Male,5,20
+321.0,426.0,,review,86.0, spaced ,Other,2,50
+803.0,177.0,banana,review,43.0, spaced ,Male,2,50
+580.0,267.0,banana,keep,28.0,trim,Female,5,20
+780.0,340.0,banana,drop,59.0,trim,,1,50
+628.0,377.0,mango,keep,87.0,trim ,Male,1,10
+643.0,386.0,apple,keep,99.0,clean,Other,4,10
+617.0,169.0,grape,review,82.0,trim ,,2,20
+779.0,500.0,orange,keep,, spaced,Male,3,50
+740.0,5.0,apple,drop,21.0, spaced ,Other,3,30
+135.0,247.0,grape,review,58.0,clean,Male,5,40
+827.0,305.0,grape,review,41.0,trim,Female,4,40
+537.0,,grape,drop,62.0, spaced ,Other,3,30
+,226.0,,,93.0,clean,Other,3,50
+515.0,298.0,banana,drop,, spaced ,Male,4,50
+967.0,304.0,apple,keep,36.0,trim,Male,2,30
+,60.0,,keep,87.0,clean,Male,1,40
+834.0,139.0,banana,review,44.0, spaced ,Female,3,40
+463.0,123.0,grape,review,61.0,trim ,Other,5,30
+785.0,,apple,drop,14.0,trim ,Female,1,10
+386.0,165.0,mango,review,, spaced,Female,1,20
+687.0,286.0,orange,review,43.0,trim ,Male,5,50
+640.0,366.0,banana,,13.0,,Other,5,20
+250.0,,mango,keep,22.0,trim,Female,1,40
+267.0,92.0,apple,review,71.0, spaced,Female,2,50
+62.0,452.0,mango,review,19.0, spaced,Male,4,40
+140.0,83.0,banana,keep,,trim ,Male,4,20
+434.0,11.0,banana,review,6.0,trim,Male,4,50
+478.0,23.0,orange,keep,3.0,clean,Female,5,10
+166.0,101.0,mango,review,44.0, spaced ,Other,3,40
+417.0,437.0,banana,drop,49.0,clean,Other,5,20
+605.0,,mango,review,63.0,trim,Female,3,40
+233.0,347.0,banana,review,58.0, spaced ,Female,3,30
+339.0,210.0,banana,drop,54.0, spaced,Female,4,30
+368.0,20.0,grape,keep,100.0,trim ,Other,3,20
+506.0,223.0,grape,,25.0, spaced,Male,4,30
+367.0,15.0,banana,drop,72.0,trim ,Female,5,50
+737.0,239.0,apple,drop,8.0,trim,Other,5,50
+328.0,280.0,banana,keep,85.0,trim ,Female,3,30
+434.0,261.0,orange,keep,37.0, spaced,Female,1,50
+380.0,142.0,apple,drop,35.0, spaced,Other,4,50
+183.0,384.0,apple,drop,14.0,clean,Male,2,40
+686.0,299.0,mango,drop,51.0, spaced,Male,2,30
+236.0,128.0,apple,drop,40.0,clean,Other,5,10
+297.0,218.0,orange,review,98.0,trim ,Female,3,30
+793.0,55.0,grape,review,18.0, spaced,Male,4,20
+949.0,462.0,banana,drop,42.0,trim,,2,10
+671.0,377.0,orange,review,91.0,trim ,Other,4,50
+917.0,144.0,apple,drop,81.0, spaced ,Other,4,20
+855.0,338.0,grape,drop,77.0,clean,Male,5,40
+481.0,,grape,drop,,trim ,Female,1,50
+771.0,,mango,,88.0,clean,Female,3,30
+329.0,28.0,mango,keep,23.0, spaced ,Male,3,40
+461.0,440.0,banana,drop,,clean,Male,3,40
+536.0,478.0,apple,keep,59.0,clean,Male,5,30
+961.0,488.0,banana,drop,35.0,trim,Other,1,50
+849.0,491.0,apple,review,22.0,clean,Other,3,50
+490.0,465.0,orange,drop,53.0, spaced,Other,2,20
+653.0,370.0,apple,keep,1.0, spaced,Male,5,50
+203.0,29.0,mango,review,72.0,trim,Other,2,10
+805.0,,grape,review,24.0, spaced,Male,2,10
+554.0,123.0,banana,drop,39.0, spaced,Other,1,30
+533.0,110.0,mango,keep,20.0, spaced ,Male,3,40
+,416.0,grape,drop,47.0,trim ,Male,1,30
+633.0,407.0,orange,review,38.0,clean,Female,3,40
+73.0,262.0,apple,drop,19.0,trim,Other,2,20
+289.0,369.0,banana,keep,89.0, spaced ,Male,3,50
+177.0,,orange,keep,76.0,trim,Female,4,50
+735.0,111.0,grape,review,39.0,trim ,Other,4,10
+36.0,431.0,banana,drop,6.0,clean,Female,1,30
+203.0,226.0,grape,review,85.0,trim,Other,1,20
+598.0,274.0,banana,drop,70.0, spaced ,Female,2,40
+695.0,232.0,banana,keep,56.0, spaced ,Male,3,30
+504.0,102.0,orange,drop,61.0,trim ,Male,5,20
+861.0,414.0,apple,review,1.0, spaced ,Female,1,20
+,380.0,orange,drop,48.0, spaced,Male,1,20
+133.0,,banana,,19.0,trim ,Male,4,10
+953.0,177.0,banana,drop,66.0,clean,Other,5,10
+615.0,322.0,,drop,94.0, spaced ,Male,5,40
+637.0,477.0,banana,keep,54.0,trim,Male,3,50
+96.0,325.0,grape,keep,, spaced,Female,1,30
+622.0,,grape,keep,67.0,clean,Female,3,50
+726.0,,grape,review,93.0,trim ,Male,3,10
+,262.0,banana,drop,4.0,clean,Male,3,50
+85.0,186.0,mango,review,32.0,trim,Other,3,30
+524.0,306.0,,keep,27.0,trim ,Female,3,40
+936.0,23.0,banana,,72.0,,Female,4,10
+724.0,96.0,mango,review,45.0, spaced,Male,1,40
+138.0,394.0,banana,review,,trim,Male,1,20
+960.0,191.0,grape,drop,48.0,,,1,50
+959.0,217.0,apple,keep,98.0,trim,Other,3,40
+170.0,272.0,grape,review,77.0,trim,Other,3,50
+801.0,220.0,mango,keep,2.0, spaced,Female,4,50
+407.0,380.0,grape,drop,99.0,clean,Other,3,40
+594.0,123.0,orange,drop,96.0,trim ,Male,3,20
+446.0,380.0,mango,,5.0,trim,Other,5,20
+783.0,105.0,banana,keep,40.0, spaced ,Female,4,50
+997.0,186.0,banana,keep,98.0,trim,Female,4,40
+796.0,294.0,apple,,84.0,trim,Other,2,50
+932.0,443.0,grape,,47.0,trim,Male,1,40
+947.0,117.0,grape,drop,55.0,trim,Female,5,40
+91.0,294.0,grape,review,3.0,trim,Male,3,10
+,33.0,grape,keep,57.0,,Female,1,50
+722.0,38.0,apple,drop,67.0,trim,Male,3,20
+591.0,384.0,grape,keep,36.0, spaced ,Female,1,20
+51.0,360.0,grape,keep,31.0,clean,Other,5,10
+96.0,189.0,banana,review,83.0,clean,Male,3,10
+521.0,312.0,orange,keep,45.0,clean,Male,4,20
+617.0,191.0,mango,drop,,clean,,3,50
+168.0,139.0,orange,,, spaced ,Other,1,50
+172.0,,grape,review,50.0, spaced,Female,4,30
+130.0,156.0,orange,keep,26.0, spaced,Other,4,20
+565.0,408.0,grape,drop,57.0,,Other,2,20
+8.0,206.0,grape,review,87.0,trim ,Male,4,50
+573.0,161.0,grape,drop,75.0,trim ,Other,2,10
+476.0,269.0,grape,keep,, spaced,Male,4,10
+466.0,380.0,mango,keep,48.0, spaced,Male,4,10
+680.0,137.0,banana,,55.0,trim ,Other,1,50
+523.0,,mango,review,69.0,clean,Female,2,10
+728.0,232.0,grape,,76.0,trim ,Other,1,50
+764.0,331.0,orange,keep,49.0, spaced ,Male,4,10
+921.0,479.0,banana,keep,32.0,,Female,2,30
+800.0,216.0,orange,keep,66.0, spaced ,Male,4,50
+518.0,100.0,grape,review,13.0, spaced,Other,3,10
+493.0,374.0,banana,review,68.0,clean,Other,1,20
+236.0,4.0,banana,keep,90.0, spaced ,Other,5,40
+600.0,229.0,mango,review,71.0,trim,Male,4,50
+140.0,490.0,orange,review,44.0,trim ,Other,2,50
+932.0,208.0,grape,drop,83.0,trim,,5,10
+846.0,343.0,apple,review,54.0, spaced,Other,4,40
+120.0,263.0,apple,keep,55.0, spaced,Female,5,20
+,108.0,mango,review,86.0, spaced,Other,1,30
+118.0,159.0,apple,keep,20.0,trim ,Other,1,50
+722.0,262.0,grape,review,78.0, spaced ,Male,1,50
+88.0,53.0,mango,drop,68.0, spaced ,,3,10
+489.0,208.0,orange,keep,, spaced ,Male,4,30
+658.0,208.0,mango,review,8.0,clean,Other,5,20
+729.0,418.0,orange,,77.0,clean,Male,5,40
+419.0,62.0,mango,drop,22.0, spaced,Other,3,50
+922.0,422.0,banana,keep,90.0, spaced ,Other,4,20
+775.0,206.0,orange,keep,80.0,trim ,Other,2,10
+209.0,326.0,banana,review,37.0,clean,Other,1,10
+,279.0,grape,keep,44.0,clean,Female,1,10
+731.0,150.0,apple,review,3.0,trim,Other,1,20
+334.0,466.0,mango,,50.0, spaced ,Male,4,50
+739.0,113.0,apple,review,6.0,trim,Female,3,20
+899.0,19.0,banana,review,99.0, spaced ,Male,4,30
+818.0,376.0,orange,review,65.0,trim,Male,1,40
+763.0,311.0,apple,keep,24.0, spaced,Other,5,40
+635.0,446.0,orange,review,81.0, spaced ,Female,4,20
+271.0,229.0,mango,keep,2.0, spaced ,Male,5,10
+796.0,9.0,mango,,55.0,clean,Other,4,10
+365.0,11.0,apple,,12.0, spaced ,Other,2,20
+533.0,217.0,orange,review,6.0, spaced,Female,4,10
+315.0,125.0,orange,keep,,clean,Male,4,30
+314.0,462.0,apple,drop,30.0,trim,Other,1,40
+158.0,,grape,,73.0,trim ,Other,1,40
+962.0,441.0,orange,review,90.0,trim ,Male,4,50
+148.0,109.0,grape,keep,78.0,trim ,Male,1,20
+,60.0,banana,keep,74.0, spaced,Other,1,40
+937.0,138.0,banana,,57.0,clean,Other,1,50
+556.0,73.0,grape,keep,38.0,trim ,Other,4,10
+438.0,201.0,grape,review,26.0, spaced ,Male,5,40
+738.0,166.0,apple,,95.0,trim,,3,10
+384.0,265.0,banana,review,53.0,clean,Female,1,30
+128.0,269.0,orange,drop,57.0,clean,Female,3,50
+730.0,1.0,mango,review,2.0,trim ,Other,3,30
+176.0,63.0,banana,keep,46.0,trim,Other,3,30
+553.0,81.0,banana,keep,69.0, spaced ,Male,3,40
+950.0,98.0,mango,drop,50.0,trim,Male,3,30
+937.0,47.0,grape,keep,,clean,Male,2,40
+361.0,,mango,keep,81.0,trim ,Male,5,50
+,275.0,grape,,3.0,trim ,Other,3,10
+613.0,,mango,review,91.0,trim,Male,2,30
+480.0,,apple,review,82.0,,Other,1,50
+140.0,235.0,banana,keep,42.0,clean,Female,4,20
+377.0,275.0,banana,keep,77.0, spaced,Male,2,30
+,166.0,apple,drop,7.0, spaced ,Other,2,40
+987.0,111.0,grape,drop,31.0, spaced,Female,3,50
+5.0,205.0,grape,review,11.0, spaced ,Male,3,20
+718.0,13.0,,keep,64.0,trim ,Male,5,50
+847.0,247.0,apple,drop,86.0,trim,Female,3,40
+952.0,471.0,apple,keep,61.0,trim ,Male,4,10
+424.0,199.0,orange,keep,72.0, spaced,Female,4,50
+119.0,55.0,orange,,15.0, spaced,Female,5,20
+271.0,354.0,banana,drop,94.0,trim,Male,1,20
+851.0,64.0,mango,drop,20.0,trim,Male,2,30
+878.0,97.0,,keep,53.0,clean,Female,4,30
+638.0,,orange,,69.0,clean,Female,1,30
+123.0,442.0,orange,drop,86.0,trim,Male,3,10
+122.0,491.0,banana,,94.0, spaced,Male,3,50
+479.0,285.0,mango,drop,60.0, spaced ,Male,5,20
+589.0,309.0,mango,keep,58.0,trim ,Other,5,10
+,323.0,apple,review,42.0, spaced ,Other,1,30
+687.0,306.0,orange,keep,57.0, spaced ,Female,2,40
+545.0,273.0,apple,review,68.0, spaced ,Female,4,10
+,494.0,orange,drop,65.0,clean,Male,1,50
+96.0,,grape,review,60.0, spaced,Male,3,40
+455.0,,orange,drop,45.0,trim,Other,5,50
+723.0,196.0,banana,drop,20.0,trim,Male,5,40
+826.0,488.0,banana,drop,6.0,trim ,Other,5,10
+432.0,202.0,banana,,43.0, spaced ,Male,1,20
+296.0,103.0,banana,keep,40.0,trim,Male,1,50
+969.0,435.0,,review,61.0, spaced ,Other,1,30
+459.0,312.0,grape,review,,clean,Other,4,10
+316.0,282.0,apple,review,71.0,trim,,1,10
+443.0,211.0,apple,keep,81.0,trim ,Male,3,30
+13.0,63.0,orange,drop,, spaced ,Female,5,30
+302.0,,grape,drop,93.0,trim ,Male,3,20
+516.0,219.0,banana,review,94.0, spaced ,Male,5,10
+919.0,,banana,,16.0,clean,Female,3,40
+739.0,154.0,grape,review,64.0,trim,Male,2,30
+782.0,75.0,banana,review,,clean,Male,5,10
+545.0,214.0,grape,drop,98.0,trim,Female,3,10
+111.0,499.0,apple,drop,59.0, spaced,Other,1,20
+391.0,,apple,drop,2.0,clean,Male,4,30
+998.0,190.0,orange,review,21.0, spaced ,Female,4,20
+45.0,334.0,banana,drop,13.0, spaced ,Other,5,10
+880.0,325.0,grape,keep,21.0, spaced,Other,1,50
+685.0,150.0,orange,drop,10.0,trim ,Female,1,40
+284.0,484.0,banana,drop,79.0,clean,,4,30
+778.0,297.0,apple,review,50.0,clean,Other,4,20
+837.0,,apple,review,68.0,clean,Male,4,40
+44.0,204.0,grape,,100.0,trim ,Male,2,50
+107.0,462.0,banana,,65.0,trim ,Female,4,40
+666.0,197.0,orange,keep,48.0,trim,Male,3,20
+1000.0,284.0,mango,drop,27.0,,Male,5,20
+24.0,307.0,mango,review,,trim ,Male,2,50
+666.0,353.0,banana,review,51.0,trim,Other,4,10
+,,apple,,76.0,trim ,Other,1,20
+651.0,75.0,grape,keep,,trim ,Other,4,10
+624.0,259.0,grape,review,17.0, spaced,Male,4,40
+91.0,267.0,banana,drop,13.0,trim ,Other,2,30
+681.0,77.0,orange,drop,69.0, spaced,Female,1,10
+898.0,337.0,apple,,52.0, spaced,Other,5,50
+864.0,60.0,grape,,32.0,clean,Female,1,30
+29.0,229.0,grape,review,31.0, spaced ,Male,3,20
+246.0,166.0,banana,review,61.0,trim ,,1,50
+241.0,78.0,orange,review,97.0, spaced,Male,3,40
+454.0,412.0,banana,review,100.0, spaced ,Other,5,10
+144.0,123.0,apple,review,,trim,Female,3,50
+855.0,128.0,apple,drop,68.0,trim,,2,10
+777.0,428.0,mango,keep,9.0, spaced,Other,2,50
+809.0,439.0,orange,review,95.0, spaced,Male,1,20
+,18.0,apple,review,2.0,trim ,Male,3,20
+15.0,,apple,keep,35.0,trim,Male,1,10
+911.0,355.0,banana,drop,73.0,clean,Male,2,50
+289.0,390.0,mango,drop,97.0, spaced,Other,1,30
+,500.0,banana,drop,18.0,trim,Female,2,40
+910.0,278.0,mango,review,67.0, spaced ,Female,1,50
+37.0,4.0,orange,drop,19.0, spaced,Male,5,30
+,,grape,review,6.0,trim,Female,4,20
+6.0,81.0,grape,review,43.0, spaced ,Female,5,40
+157.0,61.0,apple,review,58.0, spaced ,Male,4,30
+52.0,338.0,apple,drop,27.0,trim ,Male,3,20
+,302.0,mango,keep,98.0,clean,,1,50
+606.0,30.0,mango,review,62.0, spaced,Female,5,50
+981.0,85.0,apple,keep,44.0,trim,Other,5,20
+802.0,295.0,grape,,49.0, spaced ,Female,3,40
+964.0,128.0,mango,keep,47.0, spaced,Male,2,50
+,343.0,mango,keep,12.0,,Other,2,40
+288.0,206.0,banana,review,61.0,trim,Female,2,10
+,295.0,mango,drop,79.0, spaced ,Other,5,50
+245.0,,grape,,43.0,,Male,1,10
+58.0,,mango,keep,43.0, spaced ,Male,4,40
+670.0,172.0,apple,,92.0,clean,Male,4,30
+801.0,349.0,grape,review,62.0,trim,Other,4,10
+969.0,258.0,apple,review,30.0,trim,Male,1,40
+928.0,298.0,banana,keep,1.0,trim,Other,3,20
+121.0,289.0,,keep,83.0,trim ,Other,2,50
+773.0,104.0,,drop,63.0,trim,Female,3,50
+847.0,457.0,mango,,63.0,trim ,Other,1,30
+699.0,282.0,grape,keep,29.0,,Other,1,40
+820.0,360.0,banana,review,19.0,clean,Other,1,10
+838.0,441.0,orange,keep,,clean,Other,5,50
+447.0,463.0,banana,keep,, spaced ,Female,3,40
+,334.0,grape,drop,30.0, spaced,Male,2,20
+457.0,394.0,banana,,53.0, spaced ,Male,4,10
+202.0,236.0,apple,keep,100.0,trim ,Female,3,30
+114.0,369.0,orange,keep,22.0,trim ,Female,2,50
+125.0,161.0,mango,keep,24.0,trim ,Female,1,50
+698.0,356.0,orange,review,24.0,trim ,Male,2,10
+505.0,43.0,banana,keep,92.0,trim ,Female,4,40
+540.0,458.0,apple,keep,53.0,trim,Female,4,10
+746.0,123.0,mango,keep,92.0,clean,Other,2,20
+549.0,329.0,grape,keep,95.0,,Other,4,30
+631.0,6.0,apple,drop,43.0,trim ,Female,4,10
+87.0,78.0,apple,review,6.0,trim ,Other,5,10
+852.0,494.0,apple,keep,31.0,clean,Male,3,50
+449.0,417.0,banana,review,55.0, spaced ,Other,2,40
+,112.0,mango,drop,39.0,trim,Other,1,40
+814.0,66.0,apple,keep,1.0,trim ,Male,1,30
+,408.0,mango,,99.0,clean,Other,1,30
+54.0,496.0,apple,keep,31.0, spaced ,,3,10
+194.0,85.0,grape,drop,62.0, spaced,Male,2,30
+16.0,332.0,banana,drop,95.0,trim ,,2,40
+271.0,142.0,mango,drop,,trim,Other,4,20
+100.0,373.0,orange,keep,70.0,trim,Other,2,30
+710.0,210.0,banana,keep,,trim,,5,30
+523.0,63.0,banana,review,70.0,trim,Female,1,50
+,163.0,mango,,85.0,trim ,Female,2,10
+750.0,270.0,orange,keep,,clean,,1,10
+612.0,400.0,banana,drop,9.0,trim,Female,3,20
+510.0,11.0,grape,review,23.0,trim ,Female,1,10
+55.0,479.0,orange,keep,5.0,trim ,,2,50
+71.0,325.0,grape,drop,92.0,,,4,20
+617.0,438.0,,review,28.0, spaced,Male,5,20
+5.0,466.0,apple,review,54.0, spaced,Male,3,20
+43.0,77.0,apple,drop,48.0,trim ,Male,5,50
+,47.0,apple,review,69.0,trim ,Female,4,40
+885.0,389.0,orange,drop,90.0, spaced ,Female,4,30
+459.0,94.0,,keep,33.0,trim,,5,40
+710.0,74.0,grape,review,80.0,trim ,Other,1,10
+412.0,235.0,mango,keep,30.0, spaced,,2,40
+174.0,457.0,apple,keep,20.0,trim,Male,3,20
+372.0,398.0,mango,drop,11.0,trim ,Other,4,20
+92.0,259.0,mango,review,38.0, spaced,Male,5,10
+771.0,99.0,grape,review,57.0, spaced,Other,1,10
+184.0,169.0,orange,review,79.0,trim ,Other,2,40
+377.0,345.0,apple,drop,85.0, spaced ,,2,50
+981.0,79.0,apple,drop,53.0,trim ,Other,4,50
+592.0,263.0,apple,,41.0,trim ,Female,5,20
+459.0,,grape,keep,18.0,trim,Female,5,40
+,163.0,orange,,92.0, spaced,,4,10
+785.0,124.0,apple,keep,, spaced,Female,4,40
+255.0,341.0,apple,keep,,clean,Other,3,30
+637.0,458.0,apple,,63.0, spaced,Female,4,50
+873.0,74.0,grape,review,94.0, spaced ,Female,1,10
+,399.0,grape,keep,98.0, spaced ,Other,3,40
+447.0,328.0,grape,keep,71.0, spaced,Male,2,30
+146.0,485.0,apple,keep,67.0,clean,Female,5,30
+249.0,456.0,apple,keep,14.0,trim ,Other,2,30
+947.0,51.0,apple,,2.0,,Other,2,40
+542.0,372.0,grape,review,55.0, spaced ,Male,3,30
+,297.0,grape,review,71.0,clean,Male,5,30
+419.0,57.0,banana,drop,75.0, spaced,Male,5,30
+579.0,129.0,apple,keep,26.0,trim,Other,3,10
+538.0,464.0,banana,,51.0,clean,Male,5,40
+,272.0,mango,review,87.0,clean,Male,4,40
+258.0,170.0,apple,review,10.0, spaced,Female,5,30
+650.0,161.0,grape,drop,39.0,trim,Other,5,40
+443.0,419.0,orange,drop,95.0,,Male,2,20
+941.0,142.0,apple,review,20.0,trim ,Male,3,20
+158.0,80.0,mango,,32.0,trim ,Male,2,50
+149.0,287.0,orange,keep,47.0, spaced ,,2,50
+462.0,497.0,grape,drop,69.0,clean,Male,3,50
+509.0,92.0,apple,keep,26.0,trim ,Male,1,10
+691.0,128.0,banana,,,clean,Female,2,30
+405.0,235.0,grape,drop,24.0,,Male,5,40
+914.0,100.0,grape,keep,37.0,trim ,Female,1,10
+475.0,326.0,apple,,58.0,trim ,Female,4,50
+130.0,127.0,grape,drop,2.0, spaced ,Female,4,40
+120.0,65.0,mango,drop,77.0, spaced,Female,2,20
+974.0,,grape,review,67.0,trim,,3,30
+135.0,466.0,banana,keep,84.0, spaced,Other,5,50
+948.0,468.0,mango,keep,28.0, spaced,Male,5,50
+279.0,253.0,grape,review,40.0, spaced ,Female,5,50
+94.0,201.0,apple,review,90.0, spaced,Female,4,50
+305.0,410.0,apple,review,7.0, spaced ,Female,5,40
+,98.0,mango,review,50.0, spaced,Male,2,50
+428.0,327.0,banana,review,49.0,clean,Male,4,50
+786.0,341.0,apple,,45.0, spaced,Other,4,10
+611.0,356.0,orange,review,44.0,trim,Other,5,40
+401.0,109.0,,drop,75.0, spaced ,Female,2,20
+635.0,359.0,orange,review,20.0, spaced ,Male,5,30
+972.0,306.0,,drop,, spaced ,Female,3,10
+412.0,438.0,mango,,90.0, spaced,Male,1,40
+154.0,88.0,grape,review,18.0,trim,Male,4,50
+409.0,307.0,apple,drop,98.0,trim ,Male,5,30
+841.0,,apple,keep,, spaced ,Male,3,40
+218.0,140.0,apple,review,6.0, spaced ,Male,3,20
+950.0,372.0,,drop,40.0,trim ,Male,5,40
+589.0,50.0,banana,review,80.0,clean,Female,5,10
+602.0,360.0,mango,,85.0, spaced,Other,3,50
+318.0,304.0,banana,review,65.0,clean,Male,4,20
+921.0,97.0,apple,drop,82.0, spaced,Male,4,30
+37.0,,mango,review,27.0,trim ,,4,50
+299.0,373.0,banana,review,88.0,trim ,Female,4,10
+419.0,121.0,mango,keep,64.0,clean,Other,2,50
+478.0,249.0,grape,review,14.0, spaced ,Male,2,40
+475.0,31.0,mango,review,13.0, spaced,Male,1,50
+148.0,482.0,mango,drop,27.0,clean,Male,5,30
+226.0,275.0,apple,review,7.0, spaced ,Female,2,20
+96.0,466.0,grape,,29.0, spaced ,,4,30
+573.0,81.0,orange,drop,100.0,clean,Female,4,30
+351.0,103.0,grape,drop,25.0,clean,Male,4,50
+566.0,306.0,grape,review,64.0,trim ,Other,5,30
+590.0,303.0,orange,keep,98.0,clean,Female,5,30
+703.0,396.0,banana,drop,26.0,trim,,1,10
+548.0,465.0,mango,,70.0,clean,Other,5,20
+648.0,411.0,grape,review,46.0,trim,Male,2,30
+588.0,71.0,mango,,29.0,trim,Male,4,20
+653.0,155.0,banana,,96.0,trim ,Other,4,20
+617.0,457.0,mango,drop,66.0, spaced ,Other,1,10
+317.0,275.0,banana,,44.0, spaced ,Female,2,50
+247.0,434.0,orange,drop,82.0, spaced ,Male,5,50
+788.0,282.0,mango,keep,91.0, spaced,Male,1,20
+343.0,25.0,banana,keep,79.0,trim,Other,2,10
+550.0,237.0,banana,drop,87.0,trim ,Other,1,50
+197.0,,mango,drop,33.0, spaced,Male,1,50
+432.0,328.0,mango,keep,35.0, spaced,Other,4,50
+530.0,,banana,,24.0,trim ,Male,5,30
+,106.0,banana,drop,70.0,trim ,Male,3,40
+527.0,428.0,banana,keep,81.0,trim,Female,2,40
+361.0,490.0,apple,keep,67.0, spaced,Female,5,20
+962.0,,orange,drop,60.0,clean,Other,2,30
+513.0,50.0,banana,review,78.0,trim,Male,2,20
